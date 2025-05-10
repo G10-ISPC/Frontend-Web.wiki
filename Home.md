@@ -4,6 +4,8 @@
 
 Este repositorio Frontend-Web corresponde a la aplicación web Ricco Burgers, desarrollada con Angular 17. La aplicación permite a los usuarios explorar un menú de hamburguesas, agregar productos al carrito y completar la compra de manera fácil y segura. Con un diseño responsivo, Ricco Burgers ofrece una experiencia fluida en dispositivos móviles y de escritorio, enfocándose en la usabilidad y la interacción dinámica para mejorar el proceso de compra.
 
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
 - **📝 TypeScript
 - **💻 HTML5
 - **📱 CSS3
@@ -27,3 +29,11 @@ Con una interfaz de usuario interactiva y optimizada, la aplicación garantiza u
 | Ponce Dalma Florencia del Valle | Análisis, Diseño y Programación |
 
 <br>
+
+## 🧑‍💻 Espacios curriculares y Profesores:
+
+# Práctica Profesionalizante: Viviana Guillen,
+
+# Emprendedurismo: 
+
+# Tecnología y Desarrollo: 
